@@ -1,0 +1,22 @@
+CÓMO AGREGAR IMÁGENES AL SITIO
+================================
+
+Sube las imágenes a la carpeta /img/ en tu cPanel con estos nombres exactos:
+
+SLIDER (fondo del hero - se ven semitransparentes):
+  slide1.jpg  → 1200 x 400 px  (foto del taller o técnico trabajando)
+  slide2.jpg  → 1200 x 400 px  (cambio de pantalla o batería)
+  slide3.jpg  → 1200 x 400 px  (celular con agua, recuperación)
+
+GALERÍA:
+  galeria1.jpg → 400 x 400 px
+  galeria2.jpg → 400 x 400 px
+  galeria3.jpg → 400 x 400 px
+  galeria4.jpg → 400 x 400 px
+  galeria5.jpg → 400 x 400 px
+  galeria6.jpg → 400 x 400 px
+  galeria7.jpg → 400 x 400 px
+  galeria8.jpg → 400 x 400 px
+
+FORMATOS: .jpg o .webp (recomendado)
+PESO: máximo 200KB por imagen (usa https://squoosh.app para comprimir)

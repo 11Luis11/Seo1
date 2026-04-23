@@ -1,0 +1,16 @@
+IMÁGENES REQUERIDAS - subir a esta carpeta /img/
+
+SLIDER:
+  slide1.jpg  → 1200x380px - Foto del taller o técnico trabajando
+  slide2.jpg  → 1200x380px - Cambio de pantalla / batería
+  slide3.jpg  → 1200x380px - Celular mojado / recuperación
+
+GALERÍA:
+  galeria1.jpg → 200x200px
+  galeria2.jpg → 200x200px
+  galeria3.jpg → 200x200px
+  galeria4.jpg → 200x200px
+  galeria5.jpg → 200x200px
+  galeria6.jpg → 200x200px
+
+Formatos recomendados: .jpg o .webp

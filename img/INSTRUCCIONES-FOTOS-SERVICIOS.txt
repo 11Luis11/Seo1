@@ -1,0 +1,23 @@
+=== FOTOS PARA LAS TARJETAS DE SERVICIOS ===
+
+Para agregar fotos reales a las tarjetas de servicios, agrega las 
+siguientes imágenes a esta carpeta /img/ con exactamente estos nombres:
+
+  srv-pantalla.jpg     → Foto de cambio de pantalla / pantalla de celular
+  srv-bateria.jpg      → Foto de batería de celular
+  srv-agua.jpg         → Foto de celular mojado / recuperación por agua
+  srv-placa.jpg        → Foto de placa base / soldadura / circuito
+  srv-software.jpg     → Foto de software / pantalla de código / computador
+  srv-diagnostico.jpg  → Foto de diagnóstico técnico / herramientas
+
+TAMAÑO RECOMENDADO: 600 x 360 píxeles (mínimo), formato JPG u WEBP.
+ASPECT RATIO: 5:3 (horizontal / paisaje)
+
+Si no tienes las fotos, las tarjetas mostrarán el emoji como fallback 
+y seguirán viéndose bien.
+
+Puedes conseguir fotos gratuitas en:
+  - https://unsplash.com (busca "phone repair", "battery replacement", etc.)
+  - https://pexels.com
+  - https://pixabay.com
+
